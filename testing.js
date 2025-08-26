@@ -4,3 +4,7 @@ export function capitalize(str) {
 
   return capitalizedStr;
 }
+
+export function reverseString(str) {
+  return str.split("").reverse().join("");
+}

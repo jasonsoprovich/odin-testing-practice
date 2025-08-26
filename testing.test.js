@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { capitalize } from "./testing.js";
+import { capitalize, reverseString } from "./testing.js";
 
 test("capitalize first character", () => {
   const result = capitalize("test");
