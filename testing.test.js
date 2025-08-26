@@ -6,3 +6,8 @@ test("capitalize first character", () => {
   expect(result[0]).toBe(result[0].toUpperCase());
   expect(result).toBe("Test");
 });
+
+test("reverse string", () => {
+  const result = reverseString("String to reverse.");
+  expect(result).toBe(".esrever ot gnirtS");
+});
