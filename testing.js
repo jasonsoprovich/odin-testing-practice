@@ -1,8 +1,5 @@
 export function capitalize(str) {
-  const originalStr = str;
-  const capitalizedStr = originalStr[0].toUpperCase() + originalStr.slice(1);
-
-  return capitalizedStr;
+  return str[0].toUpperCase() + str.slice(1);
 }
 
 export function reverseString(str) {
