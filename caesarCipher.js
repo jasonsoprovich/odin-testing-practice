@@ -19,14 +19,17 @@ export class CaesarCipher {
     }
   }
 
-  encrypt(str) {
+  encrypt(str, shift) {
+    const updatedShift =
+      typeof shift === "number" ? this._normalizeShift(shift) : this.shift;
+
     return str
       .split("")
-      .map((char) => this._shiftChar(char, this.shift))
+      .map((char) => this._shiftChar(char, updatedShift))
       .join("");
   }
 
-  decrypt(str) {
+  decrypt(str, shift) {
     return str
       .split("")
       .map((char) => this._shiftChar(char, -this.shift))

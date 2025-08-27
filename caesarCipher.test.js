@@ -13,14 +13,18 @@ describe("caesar cipher tests", () => {
   });
 
   test("encrypt - test case preservation", () => {
-    expect(cipher.encrypt("HeLLo", 3)).toBe("KhOOr");
+    expect(cipher.encrypt("HeLLo")).toBe("KhOOr");
   });
 
   test("encrypt - test punctuation", () => {
-    expect(cipher.encrypt("Hello, World!", 3)).toBe("Khoor, Zruog!");
+    expect(cipher.encrypt("Hello, World!")).toBe("Khoor, Zruog!");
+  });
+
+  test("encrypt - shift 4", () => {
+    expect(cipher.encrypt("Hello, World!", 4)).toBe("Lipps, Asvph!");
   });
 
   test("decrypt - test punctuation", () => {
-    expect(cipher.decrypt("Khoor, Zruog!", 3)).toBe("Hello, World!");
+    expect(cipher.decrypt("Khoor, Zruog!")).toBe("Hello, World!");
   });
 });
