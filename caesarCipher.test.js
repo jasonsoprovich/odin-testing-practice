@@ -24,7 +24,15 @@ describe("caesar cipher tests", () => {
     expect(cipher.encrypt("Hello, World!", 4)).toBe("Lipps, Asvph!");
   });
 
+  test("encrypt - non string entry", () => {
+    expect(cipher.encrypt(55)).toBe("Error - Non-string entered.");
+  });
+
   test("decrypt - test punctuation", () => {
     expect(cipher.decrypt("Khoor, Zruog!")).toBe("Hello, World!");
+  });
+
+  test("decrypt - shift 4", () => {
+    expect(cipher.decrypt("Lipps, Asvph!", 4)).toBe("Hello, World!");
   });
 });
