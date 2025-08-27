@@ -31,4 +31,8 @@ describe("calculator methods", () => {
   test("multiply two numbers - negative", () => {
     expect(calc.multiply(3, -5)).toBe(-15);
   });
+
+  test("divide two numbers", () => {
+    expect(calc.divide(6, 2)).toBe(3);
+  });
 });
