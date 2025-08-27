@@ -21,6 +21,6 @@ describe("caesar cipher tests", () => {
   });
 
   test("decrypt - test punctuation", () => {
-    expect(decrypt.encrypt("Hello, World!", 3)).toBe("Khoor, Zruog!");
+    expect(cipher.decrypt("Khoor, Zruog!", 3)).toBe("Hello, World!");
   });
 });

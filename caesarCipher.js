@@ -25,4 +25,11 @@ export class CaesarCipher {
       .map((char) => this._shiftChar(char, this.shift))
       .join("");
   }
+
+  decrypt(str) {
+    return str
+      .split("")
+      .map((char) => this._shiftChar(char, -this.shift))
+      .join("");
+  }
 }
