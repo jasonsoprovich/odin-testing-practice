@@ -8,15 +8,19 @@ describe("caesar cipher tests", () => {
     cipher = new CaesarCipher();
   });
 
-  test("test wrapping", () => {
+  test("encrypt - test wrapping", () => {
     expect(cipher.encrypt("xyz")).toBe("abc");
   });
 
-  test.todo("test case preservation", () => {
-    expect(caesarCipher("HeLLo", 3)).toBe("KhOOr");
+  test("encrypt - test case preservation", () => {
+    expect(cipher.encrypt("HeLLo", 3)).toBe("KhOOr");
   });
 
-  test.todo("test punctuation", () => {
-    expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
+  test("encrypt - test punctuation", () => {
+    expect(cipher.encrypt("Hello, World!", 3)).toBe("Khoor, Zruog!");
+  });
+
+  test("decrypt - test punctuation", () => {
+    expect(decrypt.encrypt("Hello, World!", 3)).toBe("Khoor, Zruog!");
   });
 });
