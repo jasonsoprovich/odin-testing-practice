@@ -6,3 +6,19 @@ test("capitalize first character", () => {
   expect(result[0]).toBe(result[0].toUpperCase());
   expect(result).toBe("Test");
 });
+
+test("capitalize one character", () => {
+  const result = capitalize("t");
+  expect(result[0]).toBe(result[0].toUpperCase());
+  expect(result).toBe("T");
+});
+
+test("do nothing if no string", () => {
+  const result = capitalize("");
+  expect(result).toBe("");
+});
+
+test("if already capitalized, leave capitalized", () => {
+  const result = capitalize("");
+  expect(result).toBe("");
+});
