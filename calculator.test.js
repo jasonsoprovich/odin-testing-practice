@@ -19,4 +19,16 @@ describe("calculator methods", () => {
   test("subtract two numbers - negatives", () => {
     expect(calc.subtract(3, 5)).toBe(-2);
   });
+
+  test("multiply two numbers", () => {
+    expect(calc.subtract(3, 5)).toBe(15);
+  });
+
+  test("multiply two numbers - zero", () => {
+    expect(calc.subtract(3, 0)).toBe(0);
+  });
+
+  test("multiply two numbers - negative", () => {
+    expect(calc.subtract(3, -5)).toBe(-15);
+  });
 });
