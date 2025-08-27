@@ -21,14 +21,14 @@ describe("calculator methods", () => {
   });
 
   test("multiply two numbers", () => {
-    expect(calc.subtract(3, 5)).toBe(15);
+    expect(calc.multiply(3, 5)).toBe(15);
   });
 
   test("multiply two numbers - zero", () => {
-    expect(calc.subtract(3, 0)).toBe(0);
+    expect(calc.multiply(3, 0)).toBe(0);
   });
 
   test("multiply two numbers - negative", () => {
-    expect(calc.subtract(3, -5)).toBe(-15);
+    expect(calc.multiply(3, -5)).toBe(-15);
   });
 });
