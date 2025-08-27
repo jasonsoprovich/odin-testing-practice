@@ -1,14 +1,22 @@
-import { describe, expect, test } from "vitest";
-import { caesarCipher } from "./caesarCipher.js";
+import { describe, beforeEach, expect, test } from "vitest";
+import { CaesarCipher } from "./caesarCipher.js";
 
-test("test wrapping", () => {
-  expect(caesarCipher("xyz", 3)).toBe("abc");
-});
+describe("caesar cipher tests", () => {
+  let cipher;
 
-test.todo("test case preservation", () => {
-  expect(caesarCipher("HeLLo", 3)).toBe("KhOOr");
-});
+  beforeEach(() => {
+    cipher = new CaesarCipher();
+  });
 
-test.todo("test punctuation", () => {
-  expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
+  test("test wrapping", () => {
+    expect(cipher.encrypt("xyz")).toBe("abc");
+  });
+
+  test.todo("test case preservation", () => {
+    expect(caesarCipher("HeLLo", 3)).toBe("KhOOr");
+  });
+
+  test.todo("test punctuation", () => {
+    expect(caesarCipher("Hello, World!", 3)).toBe("Khoor, Zruog!");
+  });
 });
