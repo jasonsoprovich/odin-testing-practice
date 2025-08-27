@@ -35,4 +35,16 @@ describe("calculator methods", () => {
   test("divide two numbers", () => {
     expect(calc.divide(6, 2)).toBe(3);
   });
+
+  test("divide two numbers - negative", () => {
+    expect(calc.divide(6, -2)).toBe(-3);
+  });
+
+  test("divide two numbers - float", () => {
+    expect(calc.divide(6, 4)).toBe(1.5);
+  });
+
+  test("divide two numbers - div/0", () => {
+    expect(calc.divide(6, 0)).toBe("#DIV/0!");
+  });
 });
