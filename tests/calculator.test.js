@@ -1,5 +1,5 @@
 import { describe, beforeEach, expect, test } from "vitest";
-import { Calculator, calculator } from "./calculator.js";
+import { Calculator, calculator } from "../src/calculator.js";
 
 describe("calculator methods", () => {
   let calc;

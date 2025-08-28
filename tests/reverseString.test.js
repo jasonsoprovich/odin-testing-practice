@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { reverseString } from "./reverseString.js";
+import { reverseString } from "../src/reverseString.js";
 
 test("reverse string - multi word", () => {
   const result = reverseString("String to reverse.");

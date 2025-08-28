@@ -1,5 +1,5 @@
 import { describe, beforeEach, expect, test } from "vitest";
-import { CaesarCipher } from "./caesarCipher.js";
+import { CaesarCipher } from "../src/caesarCipher.js";
 
 describe("caesar cipher tests", () => {
   let cipher;

@@ -1,5 +1,5 @@
 import { describe, beforeEach, expect, test } from "vitest";
-import { AnalyzeArray } from "./analyzeArray.js";
+import { AnalyzeArray } from "../src/analyzeArray.js";
 
 describe("analyze array tests", () => {
   let array;
