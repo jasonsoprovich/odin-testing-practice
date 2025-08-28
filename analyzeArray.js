@@ -11,4 +11,12 @@ export class AnalyzeArray {
   min(array) {
     return Math.min(...array);
   }
+
+  max(array) {
+    return Math.max(...array);
+  }
+
+  length(array) {
+    return array.length;
+  }
 }

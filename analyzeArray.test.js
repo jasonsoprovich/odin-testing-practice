@@ -16,11 +16,11 @@ describe("analyze array tests", () => {
     expect(array.min([2, 1, 6, 3])).toBe(1);
   });
 
-  test.todo("analyze array - max only", () => {
-    expect(array.average([2, 1, 6, 3])).toBe(6);
+  test("analyze array - max only", () => {
+    expect(array.max([2, 1, 6, 3])).toBe(6);
   });
 
-  test.todo("analyze array - length only", () => {
-    expect(array.average([2, 1, 6, 3])).toBe(4);
+  test("analyze array - length only", () => {
+    expect(array.length([2, 1, 6, 3])).toBe(4);
   });
 });
