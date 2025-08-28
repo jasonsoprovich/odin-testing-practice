@@ -24,8 +24,8 @@ describe("analyze array tests", () => {
     expect(array.length([1, 8, 3, 4, 2, 6])).toBe(6);
   });
 
-  test.todo("analyze array - bundled object", () => {
-    expect(array.object([1, 8, 3, 4, 2, 6])).toBe({
+  test("analyze array - bundled object", () => {
+    expect(array.object([1, 8, 3, 4, 2, 6])).toStrictEqual({
       average: 4,
       min: 1,
       max: 8,

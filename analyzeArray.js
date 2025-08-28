@@ -22,10 +22,10 @@ export class AnalyzeArray {
 
   object(array) {
     return {
-      average: this.min,
-      min: this.min,
-      max: this.max,
-      length: this.length,
+      average: this.average(array),
+      min: this.min(array),
+      max: this.max(array),
+      length: this.length(array),
     };
   }
 }
