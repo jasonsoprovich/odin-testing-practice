@@ -1,6 +1,6 @@
 export class AnalyzeArray {
   constructor(array) {
-    array = this.array;
+    this.array = array ?? null;
   }
 
   average(array) {
@@ -18,5 +18,14 @@ export class AnalyzeArray {
 
   length(array) {
     return array.length;
+  }
+
+  object(array) {
+    return {
+      average: this.min,
+      min: this.min,
+      max: this.max,
+      length: this.length,
+    };
   }
 }
